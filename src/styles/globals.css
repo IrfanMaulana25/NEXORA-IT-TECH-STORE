@@ -1,0 +1,97 @@
+
+/* ========================================
+  NEXORA DESIGN SYSTEM
+  Premium Minimalist - Light Mode
+======================================== */
+
+@theme {
+  /* Brand Colors */
+  --color-forest: #123C2B;
+  --color-fresh: #25A765;
+
+  /* Background */
+  --color-soft-white: #F5F7F5;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --color-charcoal: #202522;
+  --color-secondary: #737B75;
+
+  /* Borders */
+  --color-border: #E5EAE6;
+
+  /* Status Colors */
+  --color-danger: #D94B4B;
+
+  /* Font */
+  --font-sans: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Global Variables */
+:root {
+  font-family: "Plus Jakarta Sans", Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #202522;
+  background: #FFFFFF;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  font-optical-sizing: auto;
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #FFFFFF;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ========================================
+  GLOBAL PRIMARY BUTTON STYLE
+  Bright Green by Default
+======================================== */
+
+:where(button, a)[class~="bg-forest"] {
+  background-color: #25A765 !important;
+  color: #123C2B;
+  transition: background-color 0.2s ease;
+}
+
+:where(button, a)[class~="bg-forest"]:hover {
+  background-color: #1F965A !important;
+}
